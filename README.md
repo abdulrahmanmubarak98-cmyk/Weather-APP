@@ -22,7 +22,7 @@ This project demonstrate API integration, data handling and clean UI/logic separ
 # How to run the project
 ```bash
 git clone
-https://github.com/abdulrahmanmubarak98-cmyk/Weather-APP-API.git
+https://github.com/abdulrahmanmubarak98-cmyk/Weather-APP
 install dependencies
 pip intall requests
 Add your API key
